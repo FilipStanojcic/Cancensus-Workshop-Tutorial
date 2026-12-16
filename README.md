@@ -9,9 +9,13 @@ The tutorial uses the 2021 Canadian Census for the Kitchener–Cambridge–Water
 ## 2. Folder Contents
 
 `scripts/cancensus_tutorial.R` | R script containing the commands used to install and load packages, configure the API key, explore census data, retrieve census tract information, and export the results.
+
 `outputs/waterloo_census_2021.shp` | Shapefile containing census tract geometries and associated census attributes.
+
 `outputs/waterloo_census_2021.shx` | Shapefile index file, required to access the geometry efficiently.
+
 `outputs/waterloo_census_2021.dbf` | Attribute table containing census information and geographic identifiers.
+
 `outputs/waterloo_census_2021.prj` | Projection information describing the coordinate reference system.
 
 ## 3. Data Source
