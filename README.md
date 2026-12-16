@@ -2,7 +2,7 @@
 
 ## 1. Project Description
 
-This data package accompanies the tutorial *Working with Canadian Census Data in R Using the cancensus Package*. It demonstrates how to retrieve Canadian census data using R and the `cancensus` package, explore census geographic regions and variables, and export spatial data for use in GIS software such as ArcGIS Pro.
+This data package accompanies the tutorial `Handout.pdf` *Working with Canadian Census Data in R Using the cancensus Package*. It demonstrates how to retrieve Canadian census data using R and the `cancensus` package, explore census geographic regions and variables, and export spatial data for use in GIS software such as ArcGIS Pro.
 
 The tutorial uses the 2021 Canadian Census for the Kitchener–Cambridge–Waterloo Census Metropolitan Area (CMA), Ontario, Canada.
 
